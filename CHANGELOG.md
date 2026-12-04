@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Other
 
-- Fix test failures caused by version upgrades ([#246](https://github.com/eopb/cargo-override/pull/246))
+- Bumped dependencies ([#246](https://github.com/eopb/cargo-override/pull/246))
 
 ## [0.0.8](https://github.com/eopb/cargo-override/compare/v0.0.7...v0.0.8) - 2026-01-06
 
