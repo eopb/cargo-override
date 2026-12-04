@@ -34,7 +34,7 @@ serde = { version = "1.0.219", features = ["derive"] }
 toml_edit = "0.24.0"
 url = "2.5.4"
 winnow = "1.0.2"
-clap-cargo = "0.18.3"
+clap-cargo = "0.19.1"
 
 [dev-dependencies]
 assert_cmd = "2.2.1"
